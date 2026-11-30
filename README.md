@@ -210,8 +210,8 @@ END;
 ## Roadmap
 
 - [x] Project proposal and problem definition
-- [ ] Schema design and DDL (3NF)
-- [ ] Seed data from the Cybersecurity SQL Lab dataset
+- [x] Schema design and DDL (3NF)
+- [x] Seed data from the Cybersecurity SQL Lab dataset
 - [ ] `auth_security_pkg` (ingestion, scoring, lockdown)
 - [ ] Quarantine trigger and risk rules
 - [ ] `DBMS_SCHEDULER` nightly job

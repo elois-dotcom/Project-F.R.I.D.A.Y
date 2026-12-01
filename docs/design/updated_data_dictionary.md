@@ -1,6 +1,6 @@
 # Data Dictionary: Cybersecurity SQL Lab (Phase IV)
 
-**Name:** MUTABOBA ELois | **Student ID:** 20253SEN241 | **Group:** B
+**Name:** MUTABOBA ELois | **Student ID:** 20252SEN241 | **Group:** B
 **Project:** F.R.I.D.A.Y | **ERD:** `erd.png`
 
 ## 0. Changes since Phase II

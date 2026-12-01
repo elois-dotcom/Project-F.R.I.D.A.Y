@@ -1,7 +1,7 @@
 # Data Dictionary: Cybersecurity SQL Lab (Phase IV)
 
-**Name:** <YOUR NAME> | **Student ID:** <YOUR STUDENT ID> | **Group:** <A/B/C/D>
-**Project:** Automated account quarantine for suspicious logins | **ERD:** `erd.png`
+**Name:** MUTABOBA ELois | **Student ID:** 20253SEN241 | **Group:** B
+**Project:** F.R.I.D.A.Y | **ERD:** `erd.png`
 
 ## 0. Changes since Phase II
 

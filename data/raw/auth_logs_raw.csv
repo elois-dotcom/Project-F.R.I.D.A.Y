@@ -1,4 +1,4 @@
-username,login_date,login_time,country,ip_address,success
+username,login_date,login_time,country,ip_address,success_status
 bwilson,2026-11-01,19:17:15,CAN,10.0.0.189,TRUE
 jkim,2026-11-02,17:27:02,USA,192.168.1.56,TRUE
 smartinez,2026-11-10,08:35:12,GBR,198.51.100.57,1

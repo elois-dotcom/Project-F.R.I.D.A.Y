@@ -1,6 +1,6 @@
 # Project F.R.I.D.A.Y.
 ### In-Database SIEM & Identity Threat Detection Engine
- ![FRIDAY business process diagram](image/)
+ ![FRIDAY business process diagram](image/Banner.png)
 
 *Dynamic risk scoring and automated account quarantine, modeled on the Equity Bank Rwanda fraud of February 2026*
 

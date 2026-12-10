@@ -1,8 +1,8 @@
 -- ============================================================
--- Name       : <YOUR NAME>
--- Student ID : <YOUR STUDENT ID>
--- Group      : <A/B/C/D>
--- Project    : Cybersecurity SQL Lab - Automated Account Quarantine
+-- Name       : MUTABOBA Elois
+-- Student ID : 20252SEN241
+-- Group      : B
+-- Project    : F.R.I.D.A.Y
 -- Course     : INSY 8311 - Database Development with PL/SQL (Phase IV)
 -- ============================================================
 -- Script : 04_views.sql
@@ -22,7 +22,6 @@ FROM   auth_logs l
 JOIN   employees e   ON e.employee_id = l.employee_id
 JOIN   departments d ON d.department_id = e.department_id
 WITH READ ONLY;
--- WITH READ ONLY: it is a report, nobody should edit logs through it (logs are audit evidence).
 
 -- 2. SUMMARY view: GROUP BY - logins per day
 CREATE OR REPLACE VIEW vw_daily_login_summary AS

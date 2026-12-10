@@ -1,16 +1,15 @@
 -- ============================================================
--- Name       : <YOUR NAME>
--- Student ID : <YOUR STUDENT ID>
--- Group      : <A/B/C/D>
--- Project    : Cybersecurity SQL Lab - Automated Account Quarantine
+-- Name       : MUTABOBA Elois
+-- Student ID : 20252SEN241
+-- Group      : B
+-- Project    : F.R.I.D.A.Y
 -- Course     : INSY 8311 - Database Development with PL/SQL (Phase IV)
 -- ============================================================
 -- Script : 03_indexes.sql
 -- Purpose: Index every FK column + frequently searched columns.
 --          PK/UQ indexes already exist (created by 02_constraints.sql).
 
-DEFINE index_ts = YOUR_INDEX_TABLESPACE
-
+DEFINE index_ts = friday_index;
 -- FK index: employees.department_id (join employees -> departments, parent delete check)
 CREATE INDEX idx_employees_department_id ON employees (department_id) TABLESPACE &index_ts;
 

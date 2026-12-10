@@ -1,5 +1,7 @@
 # Project F.R.I.D.A.Y.
 ### In-Database SIEM & Identity Threat Detection Engine
+ ![FRIDAY business process diagram](image/)
+
 *Dynamic risk scoring and automated account quarantine, modeled on the Equity Bank Rwanda fraud of February 2026*
 
 ![Oracle](https://img.shields.io/badge/Oracle-Database-F80000?logo=oracle&logoColor=white)

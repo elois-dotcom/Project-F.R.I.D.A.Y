@@ -31,7 +31,7 @@ CREATE INDEX idx_quarantined_accounts_employee_id ON quarantined_accounts (emplo
 -- ------------------------------------------------------------
 -- Pick a real IP from your data first:
 --   SELECT ip_address, COUNT(*) FROM auth_logs GROUP BY ip_address ORDER BY 2 DESC FETCH FIRST 3 ROWS ONLY;
-DEFINE test_ip = 10.0.0.5
+DEFINE test_ip = 192.168.1.56
 
 -- BEFORE (idx_auth_logs_ip_time does not exist yet)
 EXPLAIN PLAN SET STATEMENT_ID = 'before_idx' FOR

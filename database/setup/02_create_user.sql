@@ -1,7 +1,7 @@
---MUTABOBA_Elois_20252sen241_grpB_F.R.I.D.A.Y
+CREATE USER elois_admin IDENTIFIED BY "elois"
+  DEFAULT TABLESPACE friday_data
+  TEMPORARY TABLESPACE friday_temp
+  QUOTA UNLIMITED ON friday_data;
 
-ADMIN USER elois_admin IDENTIFIED BY "3LO15"
-  FILE_NAME_CONVERT = (
-    '/opt/oracle/oradata/XE/pdbseed/',
-    '/opt/oracle/oradata/XE/b_20252sen241_elois_friday_db/'
-  );
+GRANT CREATE SESSION, CREATE TABLE, CREATE VIEW, CREATE SEQUENCE,
+      CREATE PROCEDURE, CREATE TRIGGER TO friday_user;

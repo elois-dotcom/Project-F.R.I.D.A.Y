@@ -1,15 +1,15 @@
 -- ============================================================
--- Name       : <YOUR NAME>
--- Student ID : <YOUR STUDENT ID>
--- Group      : <A/B/C/D>
--- Project    : Cybersecurity SQL Lab - Automated Account Quarantine
+-- Name       : MUTABOBA Elois
+-- Student ID : 20252SEN241
+-- Group      : B
+-- Project    : F.R.I.D.A.Y
 -- Course     : INSY 8311 - Database Development with PL/SQL (Phase IV)
 -- ============================================================
 -- Script : 02_constraints.sql
 -- Purpose: Add named PK, UNIQUE, CHECK and FOREIGN KEY constraints.
 --          Everything is created ENABLED VALIDATE (tables are still empty).
 
-DEFINE index_ts = YOUR_INDEX_TABLESPACE
+DEFINE index_ts = friday_index
 
 -- Primary keys (surrogate identity keys; backing index in the index tablespace)
 ALTER TABLE departments          ADD CONSTRAINT pk_departments          PRIMARY KEY (department_id) USING INDEX TABLESPACE &index_ts;

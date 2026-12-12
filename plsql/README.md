@@ -2,7 +2,9 @@
 
 **Course:** INSY 8311 – Database Development with PL/SQL  
 **Project:** Project F.R.I.D.A.Y. (Autonomous Threat & Insider Attack Detection Engine)  
-**Academic Year:** 2026–2027 (Semester I)  
+**Name:** MUTABOBA Elois
+**Group**: B
+**ID**: 20252SEN241
 
 ---
 

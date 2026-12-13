@@ -16,7 +16,8 @@
 | **Student ID** | 20252SEN241 |
 | **Course** | INSY 8311 – Database Development with PL/SQL |
 | **Instructor** | Eric Maniraguha |
-| **Repository** | `Project-F.R.I.D.A.Y` |
+| **Project Title** | `Project-F.R.I.D.A.Y` |
+| **PDB Name** | `B_20252SEN241_ELOIS_FRIDAY_DB` |
 
 ---
 
